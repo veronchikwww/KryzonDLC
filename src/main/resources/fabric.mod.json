@@ -1,25 +1,28 @@
 {
-	"schemaVersion": 1,
-	"id": "mre",
-	"version": "${version}",
-	"name": "Minecraft-Render-Enhancer-2D",
-	"description": "",
-	"authors": [
-		"sxmurxy"
-	],
-	"license": "CC0-1.0",
-	"icon": "assets/mre/logo.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"dev.sxmurxy.mre.MinecraftRenderEnhancer"
-		]
-	},
-	"mixins": [],
-	"depends": {
-		"fabricloader": ">=0.16.10",
-		"minecraft": "~1.21.4",
-		"java": ">=21",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "kryzondlc",
+  "version": "${version}",
+  "name": "KryzonDLC",
+  "description": "KryzonDLC Custom Client Base",
+  "authors": ["Author"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/kryzondlc/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.kryzondlc.KryzonDLC"
+    ],
+    "client": [
+      "com.kryzondlc.KryzonDLCClient"
+    ]
+  },
+  "mixins": [
+    "mixins.kryzondlc.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
 }
